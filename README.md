@@ -109,5 +109,11 @@ python -c "import duckdb; print(duckdb.sql(\"SELECT * FROM 'data/gold/kpi_flight
 ├── tests/
 │   └── test_medallion.py       # Silver transform and gold aggregation
 ├── .github/workflows/tests.yml # Pytest on push and pull request
+├── LICENSE
 └── requirements.txt
 ```
+
+## License
+
+This project is released under the [MIT License](LICENSE). Copyright 2026 Patrick Guedes de Melo.
+
